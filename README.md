@@ -7,11 +7,6 @@
 <p align="center">
   <a href="./VERSION"><img alt="Version" src="https://img.shields.io/badge/version-v0.1.0-2563EB?style=flat-square"></a>
   <a href="https://github.com/ningshi01/Dynamic-Evolutionary-System/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/ningshi01/Dynamic-Evolutionary-System?style=flat-square&amp;logo=github"></a>
-  <a href="https://github.com/ningshi01/Dynamic-Evolutionary-System/forks"><img alt="GitHub Forks" src="https://img.shields.io/github/forks/ningshi01/Dynamic-Evolutionary-System?style=flat-square&amp;logo=github"></a>
-  <a href="https://github.com/ningshi01/Dynamic-Evolutionary-System/issues"><img alt="GitHub Issues" src="https://img.shields.io/github/issues/ningshi01/Dynamic-Evolutionary-System?style=flat-square&amp;logo=github"></a>
-  <a href="https://github.com/ningshi01/Dynamic-Evolutionary-System/commits/main"><img alt="Last Commit" src="https://img.shields.io/github/last-commit/ningshi01/Dynamic-Evolutionary-System/main?style=flat-square&amp;logo=git"></a>
-  <a href="https://kubernetes.io/"><img alt="Kubernetes Native" src="https://img.shields.io/badge/Kubernetes-native-326CE5?style=flat-square&amp;logo=kubernetes&amp;logoColor=white"></a>
-  <a href="https://istio.io/"><img alt="Istio Enabled" src="https://img.shields.io/badge/Istio-enabled-466BB0?style=flat-square&amp;logo=istio&amp;logoColor=white"></a>
   <a href="https://www.python.org/"><img alt="Python 3.9+" src="https://img.shields.io/badge/Python-3.9%2B-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white"></a>
 </p>
 
